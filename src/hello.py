@@ -1,1 +1,1 @@
-print("Hello! from codespaces")
+print("Hello world!")
